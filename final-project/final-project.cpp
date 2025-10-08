@@ -1,8 +1,10 @@
 
-#include <iostream>
+#include <iostream> 
+#include "Calc.h"
 using namespace std;
 
 int main()
 {
-    cout << "Hello World!\n";
+    Calc c1(10, 12);
+    cout << c1.add();
 }
